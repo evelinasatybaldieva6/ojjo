@@ -1,0 +1,51 @@
+@media (max-width: 768px){
+        .container{
+        max-width: 760px;
+        margin: 0 auto;
+    }
+        .header-link{
+        display: none;
+    }
+    .hero-link{
+        display: none;
+    }
+    .second-ojjo-header{
+        display: flex;
+        justify-content: center;
+    }
+    .buttons{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .cards{
+        margin-top: 50px;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .card-1{
+        margin-top: 15px;
+    }
+    .cards-2{
+         margin-top: 50px;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .tip-block{
+        display: grid;
+    }
+    .us-content{
+        display: grid;
+    }
+    .footer-content{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

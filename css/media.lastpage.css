@@ -1,0 +1,27 @@
+@media (max-width: 768px){
+    .container{
+        max-width: 760px;
+        margin: 0 auto;
+    }
+    .header-link{
+        display: none;
+    }
+    .hero-link{
+        display: none;
+    }
+        .second-ojjo-header{
+        display: flex;
+        justify-content: center;
+    }
+    .other-options-content{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .oc-block{
+        margin-top: 10px;
+    }
+           .footer-content{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
